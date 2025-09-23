@@ -3,5 +3,5 @@
 /data
 /checkpoints
 /logs
-.env
+.env/
 src/configuration/
