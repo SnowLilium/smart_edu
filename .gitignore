@@ -1,6 +1,7 @@
 /.idea
 /.venv
-/.data
-/.checkpoints
-/.logs
-/.src/configuration/
+/data
+/checkpoints
+/logs
+.env
+src/configuration/
